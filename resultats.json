@@ -1,0 +1,131 @@
+{
+ "0 dec, 1 mois, retouche 0": {
+  "trouvee": 42,
+  "plusieurs": 258,
+  "fausse": 0,
+  "rien": 0
+ },
+ "0 dec, 2 mois, retouche 0": {
+  "trouvee": 256,
+  "plusieurs": 44,
+  "fausse": 0,
+  "rien": 0
+ },
+ "0 dec, 3 mois, retouche 0": {
+  "trouvee": 300,
+  "plusieurs": 0,
+  "fausse": 0,
+  "rien": 0
+ },
+ "0 dec, 6 mois, retouche 0": {
+  "trouvee": 300,
+  "plusieurs": 0,
+  "fausse": 0,
+  "rien": 0
+ },
+ "0 dec, 6 mois, retouche 1": {
+  "trouvee": 300,
+  "plusieurs": 0,
+  "fausse": 0,
+  "rien": 0
+ },
+ "0 dec, 12 mois, retouche 0": {
+  "trouvee": 300,
+  "plusieurs": 0,
+  "fausse": 0,
+  "rien": 0
+ },
+ "0 dec, 12 mois, retouche 1": {
+  "trouvee": 300,
+  "plusieurs": 0,
+  "fausse": 0,
+  "rien": 0
+ },
+ "1 dec, 1 mois, retouche 0": {
+  "trouvee": 218,
+  "plusieurs": 82,
+  "fausse": 0,
+  "rien": 0
+ },
+ "1 dec, 2 mois, retouche 0": {
+  "trouvee": 300,
+  "plusieurs": 0,
+  "fausse": 0,
+  "rien": 0
+ },
+ "1 dec, 3 mois, retouche 0": {
+  "trouvee": 300,
+  "plusieurs": 0,
+  "fausse": 0,
+  "rien": 0
+ },
+ "1 dec, 6 mois, retouche 0": {
+  "trouvee": 300,
+  "plusieurs": 0,
+  "fausse": 0,
+  "rien": 0
+ },
+ "1 dec, 6 mois, retouche 1": {
+  "trouvee": 300,
+  "plusieurs": 0,
+  "fausse": 0,
+  "rien": 0
+ },
+ "1 dec, 12 mois, retouche 0": {
+  "trouvee": 300,
+  "plusieurs": 0,
+  "fausse": 0,
+  "rien": 0
+ },
+ "1 dec, 12 mois, retouche 1": {
+  "trouvee": 300,
+  "plusieurs": 0,
+  "fausse": 0,
+  "rien": 0
+ },
+ "regle hors liste": {
+  "rien": 300,
+  "fausse": 0
+ },
+ "ecart max median": 24.69154534895985,
+ "exemple": {
+  "a": 53.153153153153156,
+  "b": 60.043431053203044,
+  "parts": {
+   "date": 11.397031141707913,
+   "unite": 1.0739163031767198,
+   "sav": -0.8144255997191922,
+   "mois": -4.7662439451155505
+  }
+ },
+ "base corrigee 1%, exacte": {
+  "juste": 81,
+  "fausse": 0,
+  "demande": 219
+ },
+ "base corrigee 1%, proche": {
+  "juste": 290,
+  "fausse": 1,
+  "demande": 9
+ },
+ "base corrigee 3%, exacte": {
+  "juste": 4,
+  "fausse": 0,
+  "demande": 296
+ },
+ "base corrigee 3%, proche": {
+  "juste": 240,
+  "fausse": 0,
+  "demande": 60
+ },
+ "base corrigee 5%, exacte": {
+  "juste": 0,
+  "fausse": 0,
+  "demande": 300
+ },
+ "base corrigee 5%, proche": {
+  "juste": 174,
+  "fausse": 9,
+  "demande": 117
+ }
+}
